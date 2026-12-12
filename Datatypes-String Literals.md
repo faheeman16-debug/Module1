@@ -14,6 +14,7 @@ men_stepped_on_the_moon=input()
 print(men_stepped_on_the_moon)
 ## Output
 Hello
+
 Hello
 ## Result
 Thus, the Python program to read a string from the user and print it was executed successfully.
