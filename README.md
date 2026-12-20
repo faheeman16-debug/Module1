@@ -89,3 +89,64 @@ a
 ```
 ## Result
 Thus, the Python program to print the characters 'T' and 'a' using character literals was executed successfully.
+# 🧮 Datatypes-Complex Number Creation in Python
+
+## 🎯 Aim
+To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
+
+## 🧠 Algorithm
+1. Read an integer input from the user and assign it to the variable `a` (real part).
+2. Read another integer input from the user and assign it to the variable `b` (imaginary part).
+3. Create a complex number `x` using the `complex(a, b)` function.
+4. Print the complex number `x`.
+5. Print the real part of `x` using `x.real`.
+6. Print the imaginary part of `x` using `x.imag`.
+
+## 💻 Program
+
+```python
+a = int(input("Enter the real part: "))
+b = int(input("Enter the imaginary part: "))
+
+x = complex(a, b)
+
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+```
+## Output
+```text
+Enter the real part: 5
+Enter the imaginary part: 3
+Complex number: (5+3j)
+Real part: 5.0
+Imaginary part: 3.0
+```
+## Result
+Thus, the Python program to create a complex number and display its real and imaginary parts was executed successfully.
+
+# Datatypes-Read and Print a String in Python
+
+## 🎯 Aim
+To write a Python program to read a string from the user and then print it.
+
+## 🧠 Algorithm
+1. Assign a variable named `men_stepped_on_the_moon`.
+2. Use `input()` to read a string from the user and store it in the variable.
+3. Print the value stored in the variable.
+
+## 🧾 Program
+
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+
+print(men_stepped_on_the_moon)
+```
+
+## Output
+```text
+Enter a string: Hello Python
+Hello Python
+```
+## Result
+Thus, the Python program to read a string from the user and print it was executed successfully.
